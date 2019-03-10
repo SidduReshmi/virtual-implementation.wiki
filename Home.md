@@ -34,7 +34,31 @@
 ## Electronic Circuit Diagram of Subsystems
 ### 1.User Input
 ![](https://user-images.githubusercontent.com/47130751/54081288-4e204000-4328-11e9-910d-2ca898fa5faf.jpg)
+### 2.Notification
 ![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
+### 3.Shoe Detection
 ![](https://user-images.githubusercontent.com/47130751/54081318-0b129c80-4329-11e9-8740-2a3c9e47d5ac.jpg)
+### 4.Cleaning
 ![](https://user-images.githubusercontent.com/47130751/54081333-5fb61780-4329-11e9-9f86-0cb8f3136405.jpg)
+## Virtual Integration
+### Assembly of 3D modelling
+### Bill of Materials(BOM)
+| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
+|--------|-----------|-------------------------------------|-------------|----------|-------------|
+| 1. |Micro controller|   Arduino Mega  |   AT2560  |    1 | - |
+|2.| Numeric Keypad | - |  | 1 | -|
+|3.| Jumper Wire |        | | 50 |  |
+|4.|Bazzer|          |  3.5V-5V, current<25mA          | 1 |         |
+|5.|LED light|         |           | 5 |            |
+|6.| IR sensor |  Carbon ceramic composite material        |            | 1|            |
+|7. |Relay Module |           -                  | 5v, 10A         | 4 |      |
+|8.  |DC geared Motor |                          | 12V, 30 rpm        | 3 |        |
+| 9. |DC geared Motor  |                | 12V,500 rpm      |  1 |          |      
+|10. | Shoe Brush |    Soft bristles            |             |  1        |
+|11. | Micro Servo Motor |                  | 9g, 180        |  1 |       |
+|12. | Rack       |     Aluminium               |  -       |  2 |        |
+|13. |  Penion       |   Aluminium              |   -      |  6 |         |
+|14. |  Dummy Shaft |                   |        |   4 |        |
+|15. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
+## Flow Chart
 ![](https://user-images.githubusercontent.com/47130751/54081350-b4f22900-4329-11e9-9013-9605175240a4.jpg)
