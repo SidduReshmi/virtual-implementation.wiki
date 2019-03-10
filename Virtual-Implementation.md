@@ -1,4 +1,4 @@
-## 3D Models of subsystems
+## 3D Models of Subsystems
 ### 1.User Input
 ![](https://user-images.githubusercontent.com/47130751/54084604-d4547a80-4358-11e9-9cb0-792d6eb10281.jpg)
 ### 2.Shoe Detection
@@ -7,7 +7,7 @@
 ![](https://user-images.githubusercontent.com/47130751/54084666-8ee47d00-4359-11e9-9409-8bdc00599982.jpg)
 ![](https://user-images.githubusercontent.com/47130751/54084669-9572f480-4359-11e9-988a-0828acfb3d16.jpg)
 
-## Bill of Materials(BOM) of subsystems
+## Bill of Materials(BOM) of Subsystems
 
 ### 1.User Input
 | Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
@@ -51,7 +51,7 @@
 ![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
 
 ## Virtual Integration
-### Assembly of 3D modelling
+### Assembly of 3D Modelling
 ### Bill of Materials(BOM)
 | Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
 |--------|-----------|-------------------------------------|-------------|----------|-------------|
