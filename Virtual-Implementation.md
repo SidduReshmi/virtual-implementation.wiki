@@ -2,8 +2,8 @@
 ### 1.User Input
 ![](https://user-images.githubusercontent.com/47130751/54084604-d4547a80-4358-11e9-9cb0-792d6eb10281.jpg)
 ### 2.Shoe Detection
-
-
+![](https://user-images.githubusercontent.com/47130751/54084637-33b28a80-4359-11e9-8a88-e823ec3aaa88.jpg)
+### 3.Cleaning
 
 
 
