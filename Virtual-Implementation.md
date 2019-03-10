@@ -4,7 +4,7 @@
 ### 2.Shoe Detection
 ![](https://user-images.githubusercontent.com/47130751/54084637-33b28a80-4359-11e9-8a88-e823ec3aaa88.jpg)
 ### 3.Cleaning
-
+![](https://user-images.githubusercontent.com/47130751/54084666-8ee47d00-4359-11e9-9409-8bdc00599982.jpg)
 
 
 ## Bill of Materials(BOM) of subsystems
