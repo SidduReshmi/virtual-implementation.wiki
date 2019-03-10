@@ -27,6 +27,10 @@
 |4. | Shoe Brush |    Soft bristles            |             |  1        |
 |5. | Micro Servo Motor |                  | 9g, 180        |  1 |       |
 |6. | Rack       |     Aluminium               |  -       |  2 |        |
-|7. |  Penion       |   aluminium              |   -      |  6 |         |
+|7. |  Penion       |   Aluminium              |   -      |  6 |         |
 |8. |  Dummy Shaft |                   |        |   4 |        |
 |9. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
+
+## Electronic Circuit Diagram of Subsystems
+### 1.User Input
+
