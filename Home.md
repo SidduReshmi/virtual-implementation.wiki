@@ -1,0 +1,32 @@
+## Bill of Materials(BOM) of subsystems
+
+### 1.User Input
+| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
+|--------|-----------|-------------------------------------|-------------|----------|-------------|
+| 1. |Micro controller|   Arduino Mega  |   AT2560  |    1 | - |
+|2.| Numeric Keypad | - |  | 1 | -|
+|3.| Jumper Wire |        | | 50 |  |
+
+### 2.Notification
+| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
+|--------|-----------|-------------------------------------|-------------|----------|-------------|
+|1.|Bazzer|          |  3.5V-5V, current<25mA          | 1 |         |
+|2.|LED light|         |           | 5 |            |
+
+### 3.Shoe Detection
+| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
+|--------|-----------|-------------------------------------|-------------|----------|-------------|
+|1.| IR sensor |  Carbon ceramic composite material        |            | 1|            |
+
+### 4.Cleaning
+| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
+|--------|-----------|-------------------------------------|-------------|----------|-------------|
+|1. |Relay Module |           -                  | 5v, 10A         | 4 |      |
+|2.  |DC geared Motor |                          | 12V, 30 rpm        | 3 |        |
+| 3. |DC geared Motor  |                | 12V,500 rpm      |  1 |          |      
+|4. | Shoe Brush |    Soft bristles            |             |  1        |
+|5. | Micro Servo Motor |                  | 9g, 180        |  1 |       |
+|6. | Rack       |     Aluminium               |  -       |  2 |        |
+|7. |  Penion       |   aluminium              |   -      |  6 |         |
+|8. |  Dummy Shaft |                   |        |   4 |        |
+|9. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
