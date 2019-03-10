@@ -7,18 +7,12 @@
 |2.| Numeric Keypad | - |  | 1 | -|
 |3.| Jumper Wire |        | | 50 |  |
 
-### 2.Notification
-| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
-|--------|-----------|-------------------------------------|-------------|----------|-------------|
-|1.|Bazzer|          |  3.5V-5V, current<25mA          | 1 |         |
-|2.|LED light|         |           | 5 |            |
-
-### 3.Shoe Detection
+### 2.Shoe Detection
 | Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
 |--------|-----------|-------------------------------------|-------------|----------|-------------|
 |1.| IR sensor |  Carbon ceramic composite material        |            | 1|            |
 
-### 4.Cleaning
+### 3.Cleaning
 | Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
 |--------|-----------|-------------------------------------|-------------|----------|-------------|
 |1. |Relay Module |           -                  | 5v, 10A         | 4 |      |
@@ -31,15 +25,22 @@
 |8. |  Dummy Shaft |                   |        |   4 |        |
 |9. |Housing| Acrylic Sheet                  |  (60 x 60)cm       |   l  |Laser cutting        |
 
+### 4.Notification
+| Sl.no. | Part Name | Material with which part is made of | Description | Quantity | Fabrication |
+|--------|-----------|-------------------------------------|-------------|----------|-------------|
+|1.|Bazzer|          |  3.5V-5V, current<25mA          | 1 |         |
+|2.|LED light|         |           | 5 |            |
+
 ## Electronic Circuit Diagram of Subsystems
 ### 1.User Input
 ![](https://user-images.githubusercontent.com/47130751/54081288-4e204000-4328-11e9-910d-2ca898fa5faf.jpg)
-### 2.Notification
-![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
-### 3.Shoe Detection
+### 2.Shoe Detection
 ![](https://user-images.githubusercontent.com/47130751/54081318-0b129c80-4329-11e9-8740-2a3c9e47d5ac.jpg)
-### 4.Cleaning
+### 3.Cleaning
 ![](https://user-images.githubusercontent.com/47130751/54081333-5fb61780-4329-11e9-9f86-0cb8f3136405.jpg)
+### 4.Notification
+![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
+
 ## Virtual Integration
 ### Assembly of 3D modelling
 ### Bill of Materials(BOM)
