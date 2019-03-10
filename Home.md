@@ -34,3 +34,4 @@
 ## Electronic Circuit Diagram of Subsystems
 ### 1.User Input
 ![](https://user-images.githubusercontent.com/47130751/54081288-4e204000-4328-11e9-910d-2ca898fa5faf.jpg)
+![](https://user-images.githubusercontent.com/47130751/54081300-ae16e680-4328-11e9-8730-83ed469949d0.jpg)
